@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { DashboardIcon, TransactionsIcon } from './Icons.jsx';
+import ceha from '../asset/ceha.png';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Dashboard', icon: DashboardIcon, end: true },
@@ -14,18 +15,17 @@ export function ProfileAvatar({ sizeClass = 'h-16 w-16' }) {
     return (
       <div
         className={`${sizeClass} flex shrink-0 items-center justify-center rounded-full border border-white/10 bg-[#1c1c1c] text-sm font-medium tracking-wide text-[#f5f5f5]`}
-        aria-label="Gift Chinedu"
+        aria-label="Ceha"
       >
-        GC
+        CEHA
       </div>
     );
   }
 
   return (
-    /* replace with Gift's photo; put the file in /public and use /gift.jpg */
     <img
-      src="https://placehold.co/160x160/1c1c1c/f5f5f5?text=GC"
-      alt="Gift Chinedu"
+      src={ceha}
+      alt="CEHA"
       referrerPolicy="no-referrer"
       onError={() => setImgFailed(true)}
       className={`${sizeClass} shrink-0 rounded-full border border-white/10 bg-[#1c1c1c] object-cover`}
@@ -43,7 +43,7 @@ export default function Sidebar() {
       <div className="flex flex-col items-center text-center">
         <ProfileAvatar sizeClass="h-12 w-12 lg:h-20 lg:w-20" />
         <p className="mt-4 hidden text-base font-normal tracking-tight text-[#f5f5f5] lg:block">
-          Gift Chinedu
+          CEHA
         </p>
       </div>
 
