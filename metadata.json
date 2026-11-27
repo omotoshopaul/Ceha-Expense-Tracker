@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "A clean dark-mode personal expense tracker for managing Nigerian Naira income, monthly spending statistics, and transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
